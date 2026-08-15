@@ -1,0 +1,2896 @@
+{
+  "total_issues": 413,
+  "data": [
+    {
+      "category": "Performance",
+      "details": "Page took 5866.31ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "1 of 25 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product-category/construction-adhesives/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4572.51ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/construction-adhesives/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 164 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-adhesive-flex-porselen/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-adhesive-flex-porselen/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4915.17ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/tile-adhesive-flex-porselen/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 26 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-adhesive/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 28 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-adhesive/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5094.42ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/tile-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 168 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-adhesive-all-in-one/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 20 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-adhesive-all-in-one/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4074.65ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/tile-adhesive-all-in-one/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/slab-powder-adhesive/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3890.45ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/slab-powder-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 165 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/c2te/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/c2te/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4139.99ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/c2te/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 167 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/c2te-2/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/c2te-2/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4138.92ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/c2te-2/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 161 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4128.79ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 26 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/heblex-block-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 168 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/heblex-block-adhesive/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/heblex-block-adhesive/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4118.2ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/heblex-block-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/latex-primer/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 170 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/latex-primer/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 24 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/latex-primer/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4425.61ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/latex-primer/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d8%b3%d9%87-%d8%ac%d8%b2%d8%a6%db%8c-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3940.42ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d8%b3%d9%87-%d8%ac%d8%b2%d8%a6%db%8c-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 23 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/thatch-powder/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 162 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/thatch-powder/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/thatch-powder/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4497.56ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/thatch-powder/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/white-roof-insulation/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 22 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/white-roof-insulation/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4402.59ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/white-roof-insulation/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no meta description",
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/waterproofing/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/waterproofing/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4679.42ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/waterproofing/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 21 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/s500/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 171 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/s500/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 24 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/s500/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4668.05ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/s500/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/construction/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4118.8ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/construction/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 175 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/emulsifier-insulator/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 22 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/emulsifier-insulator/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4550.93ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/emulsifier-insulator/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 19 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/concrete-annei-stuck/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 169 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/concrete-annei-stuck/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/concrete-annei-stuck/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4473.65ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/concrete-annei-stuck/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 176 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/facade-protection/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 20 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/facade-protection/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4138.77ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/facade-protection/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 29 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bitumen-glue-repair/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 173 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bitumen-glue-repair/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bitumen-glue-repair/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3855.25ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/bitumen-glue-repair/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 27 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/waterproof-concrete-adhesive/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 24 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/waterproof-concrete-adhesive/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4228.18ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/waterproof-concrete-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 168 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/p-c30/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/p-c30/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4416.84ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/p-c30/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 27 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/cliner-of-building-surfaces/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 169 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/cliner-of-building-surfaces/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 24 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/cliner-of-building-surfaces/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4636.88ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/cliner-of-building-surfaces/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 26 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/powder-waterproof/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 164 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/powder-waterproof/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/powder-waterproof/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4364.77ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/powder-waterproof/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 29 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/polyurtan-joint-sealant/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 163 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/polyurtan-joint-sealant/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/polyurtan-joint-sealant/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4306.92ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/polyurtan-joint-sealant/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 24 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/waterproof-nano/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 175 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/waterproof-nano/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 22 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/waterproof-nano/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4444.85ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/waterproof-nano/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/pvc-waterstop/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 163 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/pvc-waterstop/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "5 of 35 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/pvc-waterstop/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5037.57ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/pvc-waterstop/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 167 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3736.89ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 162 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/hydro-flex-waterstop/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 24 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/hydro-flex-waterstop/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4304.49ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/hydro-flex-waterstop/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4066.86ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/concrete-admixtures/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 174 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/power-microsilica-gel/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 22 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/power-microsilica-gel/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4194.56ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/power-microsilica-gel/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 171 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/microsilica-gel/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/microsilica-gel/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3780.9ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/microsilica-gel/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 27 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/microsilica-powder/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 170 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/microsilica-powder/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/microsilica-powder/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3859.61ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/microsilica-powder/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 23 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 171 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4823.26ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 164 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5367.98ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 19 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/cu150/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 167 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/cu150/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/cu150/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5431.81ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/cu150/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 173 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/katrock/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/katrock/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3944.24ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/katrock/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 26 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 172 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3957.61ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 166 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3731.14ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 22 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 172 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3627.57ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no meta description",
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/grouts-and-repairs/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/grouts-and-repairs/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3971.52ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/grouts-and-repairs/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 164 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/acid-proof-pp-fibers/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 28 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/acid-proof-pp-fibers/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4513.9ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/acid-proof-pp-fibers/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 174 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/expand-grout/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/expand-grout/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4630.02ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/expand-grout/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 169 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/epoxy-grout/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/epoxy-grout/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3766.73ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/epoxy-grout/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 28 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 167 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4133.0ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 27 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bx2300/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 163 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bx2300/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bx2300/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3598.01ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/bx2300/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 29 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/fl80/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 173 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/fl80/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/fl80/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3799.8ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/fl80/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 172 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/concrete-repair/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/concrete-repair/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3973.76ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/concrete-repair/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 165 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3849.94ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 28 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 171 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 24 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4363.21ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/nano-repair/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4304.09ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/nano-repair/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 165 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/nano-repair-2/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/nano-repair-2/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4640.25ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/nano-repair-2/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 23 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/pointing-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 169 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/pointing-adhesive/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/pointing-adhesive/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 6111.25ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/pointing-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 27 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product-category/tiling-accessories/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no meta description",
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/tiling-accessories/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/tiling-accessories/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5971.91ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/tiling-accessories/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 23 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-leveling-system/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-leveling-system/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 6108.72ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/tile-leveling-system/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 161 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-leveling-system-lukev/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 20 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-leveling-system-lukev/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5030.27ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/tile-leveling-system-lukev/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 21 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-spacer/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 26 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/tile-spacer/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5231.89ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/tile-spacer/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 18 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 167 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 20 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5236.65ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 22 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bracket/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 174 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bracket/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/bracket/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4618.84ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/bracket/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 16 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/suction-lifter/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 164 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/suction-lifter/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 25 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/suction-lifter/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4899.79ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/suction-lifter/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 21 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/stone-scoop/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 164 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/stone-scoop/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 21 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/stone-scoop/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4995.9ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/stone-scoop/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 24 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/fg40/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 166 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/fg40/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 25 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/fg40/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5196.01ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/fg40/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/blog/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no meta description",
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "url": "https://interlux.ir/blog/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/blog/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4484.86ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/blog/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 21 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/about-us/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/about-us/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4565.79ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/about-us/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 65 characters (recommended: ≤60)",
+      "issue": "Title Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/contact-us/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/contact-us/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4258.58ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/contact-us/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 27 characters (recommended: 120-160)",
+      "issue": "Meta Description Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/shop/"
+    },
+    {
+      "category": "Technical",
+      "details": "Page has no canonical URL specified",
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "1 of 30 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4667.07ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/shop/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 26 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 171 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4910.46ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 172 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5052.25ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 174 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4791.9ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4302.0ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/powder-vs-paste-tile-adhesive/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4337.21ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/how-to-use-paste-tile-adhesive/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4154.79ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/porcelain-slab-installation-polymer-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 29 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/thatch/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 173 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/thatch/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/thatch/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4596.0ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/thatch/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4010.21ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/pool/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "1 of 23 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4236.86ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no meta description",
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/slab/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/slab/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "1 of 14 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/slab/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3886.46ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/slab/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 161 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4277.82ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d8%b3%d9%87-%d8%ac%d8%b2%d8%a6%db%8c-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D8%B3%D9%87-%D8%AC%D8%B2%D8%A6%DB%8C-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D8%B3%D9%87-%D8%AC%D8%B2%D8%A6%DB%8C-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4600.33ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D8%B3%D9%87-%D8%AC%D8%B2%D8%A6%DB%8C-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4051.24ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/waterproof-tile-adhesive/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 174 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4179.86ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 167 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3939.84ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4026.06ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/concrete-admixtures/concrete-fibers/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no meta description",
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/concrete-admixtures/concrete-plasticizers/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/concrete-admixtures/concrete-plasticizers/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3812.34ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product-category/concrete-admixtures/concrete-plasticizers/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 23 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 171 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4556.24ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 164 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4410.36ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 26 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 172 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4524.09ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 166 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4398.05ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 22 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 172 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4491.26ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 28 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 167 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4102.07ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 165 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4129.7ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 28 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 171 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 24 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4047.25ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 18 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 167 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 20 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 4001.44ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 19 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/general/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no meta description",
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "url": "https://interlux.ir/general/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/general/"
+    },
+    {
+      "category": "Technical",
+      "details": "Page has no canonical URL specified",
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "url": "https://interlux.ir/general/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3687.78ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/general/"
+    },
+    {
+      "category": "Indexability",
+      "details": "Page is BLOCKED from search engines - has noindex directive",
+      "issue": "Noindex Tag Present",
+      "type": "error",
+      "url": "https://interlux.ir/general/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no meta description",
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "url": "https://interlux.ir/author/shahriyar-fatahi/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/author/shahriyar-fatahi/"
+    },
+    {
+      "category": "Technical",
+      "details": "Page has no canonical URL specified",
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "url": "https://interlux.ir/author/shahriyar-fatahi/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3645.91ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/author/shahriyar-fatahi/"
+    },
+    {
+      "category": "Indexability",
+      "details": "Page is BLOCKED from search engines - has noindex directive",
+      "issue": "Noindex Tag Present",
+      "type": "error",
+      "url": "https://interlux.ir/author/shahriyar-fatahi/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/2/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 41 characters (recommended: 120-160)",
+      "issue": "Meta Description Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/2/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/shop/page/2/"
+    },
+    {
+      "category": "Technical",
+      "details": "Page has no canonical URL specified",
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/2/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3699.6ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/shop/page/2/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/3/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 41 characters (recommended: 120-160)",
+      "issue": "Meta Description Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/3/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/shop/page/3/"
+    },
+    {
+      "category": "Technical",
+      "details": "Page has no canonical URL specified",
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/3/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3674.73ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/shop/page/3/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/4/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 41 characters (recommended: 120-160)",
+      "issue": "Meta Description Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/4/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/shop/page/4/"
+    },
+    {
+      "category": "Technical",
+      "details": "Page has no canonical URL specified",
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/4/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3479.59ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/shop/page/4/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 26 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 171 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3815.87ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 172 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 3603.77ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 174 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5046.3ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 174 characters (recommended: ≤160)",
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Technical",
+      "details": "Canonical points to: https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "4 of 17 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 5643.83ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "SEO",
+      "details": "Title is 25 characters (recommended: 30-60)",
+      "issue": "Title Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/1/"
+    },
+    {
+      "category": "SEO",
+      "details": "Description is 27 characters (recommended: 120-160)",
+      "issue": "Meta Description Too Short",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/1/"
+    },
+    {
+      "category": "SEO",
+      "details": "Page has no H1 heading",
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "url": "https://interlux.ir/shop/page/1/"
+    },
+    {
+      "category": "Technical",
+      "details": "Page has no canonical URL specified",
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/1/"
+    },
+    {
+      "category": "Accessibility",
+      "details": "1 of 30 images lack alt text",
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "url": "https://interlux.ir/shop/page/1/"
+    },
+    {
+      "category": "Performance",
+      "details": "Page took 7626.71ms to respond (recommended: <3000ms)",
+      "issue": "Slow Response Time",
+      "type": "error",
+      "url": "https://interlux.ir/shop/page/1/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D8%B3%D9%87-%D8%AC%D8%B2%D8%A6%DB%8C-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d8%b3%d9%87-%d8%ac%d8%b2%d8%a6%db%8c-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d8%b3%d9%87-%d8%ac%d8%b2%d8%a6%db%8c-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D8%B3%D9%87-%D8%AC%D8%B2%D8%A6%DB%8C-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 87.3% similar to https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 87.3% similar to https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 93.6% similar to https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 93.6% similar to https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 87.3% similar to https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 87.3% similar to https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 93.6% similar to https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 93.6% similar to https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 88.6% similar to https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 88.6% similar to https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 87.3% similar to https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 87.3% similar to https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 88.6% similar to https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 88.6% similar to https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 93.6% similar to https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 93.6% similar to https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 88.6% similar to https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 88.6% similar to https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 100.0% similar to https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 87.3% similar to https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 87.3% similar to https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 93.6% similar to https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 93.6% similar to https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 88.6% similar to https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    },
+    {
+      "category": "Duplication",
+      "details": "Content is 88.6% similar to https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/",
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "url": "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "target": "https://interlux.ir/",
+  "generated_at": "2026-08-15 17:17:47 UTC",
+  "stats": {
+    "baseUrl": "https://interlux.ir",
+    "crawled": 392,
+    "depth": 3,
+    "discovered": 103,
+    "speed": 2.44,
+    "start_time": 1786814106.3009787
+  },
+  "totals": {
+    "urls": 392,
+    "links": 10387,
+    "issues": 413,
+    "internal_links": 9223,
+    "external_links": 1164
+  },
+  "status_codes": {
+    "200": 392
+  },
+  "seo_gaps": {
+    "missing_title": 289,
+    "missing_meta_description": 297,
+    "missing_h1": 304,
+    "missing_canonical": 296
+  },
+  "issue_counts": {
+    "Slow Response Time": 103,
+    "Images Without Alt Text": 83,
+    "Meta Description Too Long": 68,
+    "Duplicate Content Detected": 56,
+    "Title Too Short": 49,
+    "Canonical URL Different": 16,
+    "Missing H1 Tag": 15,
+    "Missing Meta Description": 8,
+    "Missing Canonical URL": 7,
+    "Meta Description Too Short": 5,
+    "Noindex Tag Present": 2,
+    "Title Too Long": 1
+  },
+  "elapsed_seconds": 161.0,
+  "crawl_id": 1,
+  "final_status": "completed",
+  "note": "LibreCrawl also followed image asset links under /wp-content/uploads/. Use html_pages.* and html_issues.* for page SEO analysis; images.* for media inventory.",
+  "html_pages": {
+    "count": 103,
+    "status_codes": {
+      "200": 103
+    },
+    "seo_gaps": {
+      "missing_title": 0,
+      "missing_meta_description": 8,
+      "missing_h1": 15,
+      "missing_canonical": 7
+    },
+    "issue_counts": {
+      "Slow Response Time": 103,
+      "Images Without Alt Text": 83,
+      "Meta Description Too Long": 68,
+      "Duplicate Content Detected": 56,
+      "Title Too Short": 49,
+      "Canonical URL Different": 16,
+      "Missing H1 Tag": 15,
+      "Missing Meta Description": 8,
+      "Missing Canonical URL": 7,
+      "Meta Description Too Short": 5,
+      "Noindex Tag Present": 2,
+      "Title Too Long": 1
+    },
+    "avg_response_time_ms": 4423.5,
+    "avg_word_count": 1347.1
+  },
+  "images": {
+    "count": 289,
+    "by_type": {
+      "image/jpeg": 273,
+      "image/webp": 9,
+      "image/png": 7
+    }
+  },
+  "other_urls": 0
+}

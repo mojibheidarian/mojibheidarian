@@ -1,0 +1,423 @@
+{
+  "target": "https://interlux.ir/",
+  "crawled_at": "2026-08-15T17:20:24.236110+00:00",
+  "totals": {
+    "all_crawled_urls": 488,
+    "html_pages": 103,
+    "images": 385,
+    "other": 0,
+    "links": 10387,
+    "issues_all": 413,
+    "issues_on_html_pages": 413,
+    "issues_on_images_or_other": 0,
+    "status_200": 488
+  },
+  "html_seo_flags": {
+    "missing_title_count": 0,
+    "missing_meta_description_count": 8,
+    "missing_h1_count": 15,
+    "missing_canonical_count": 7,
+    "missing_title": [],
+    "missing_meta_description": [
+      "https://interlux.ir/product-category/waterproofing/",
+      "https://interlux.ir/product-category/grouts-and-repairs/",
+      "https://interlux.ir/product-category/tiling-accessories/",
+      "https://interlux.ir/blog/",
+      "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/slab/",
+      "https://interlux.ir/product-category/concrete-admixtures/concrete-plasticizers/",
+      "https://interlux.ir/general/",
+      "https://interlux.ir/author/shahriyar-fatahi/"
+    ],
+    "missing_h1": [
+      "https://interlux.ir/product-category/waterproofing/",
+      "https://interlux.ir/product-category/grouts-and-repairs/",
+      "https://interlux.ir/product-category/tiling-accessories/",
+      "https://interlux.ir/blog/",
+      "https://interlux.ir/about-us/",
+      "https://interlux.ir/contact-us/",
+      "https://interlux.ir/shop/",
+      "https://interlux.ir/product-category/construction-adhesives/tile-adhesive/slab/",
+      "https://interlux.ir/product-category/concrete-admixtures/concrete-plasticizers/",
+      "https://interlux.ir/general/",
+      "https://interlux.ir/author/shahriyar-fatahi/",
+      "https://interlux.ir/shop/page/4/",
+      "https://interlux.ir/shop/page/2/",
+      "https://interlux.ir/shop/page/3/",
+      "https://interlux.ir/shop/page/1/"
+    ],
+    "missing_canonical": [
+      "https://interlux.ir/shop/",
+      "https://interlux.ir/general/",
+      "https://interlux.ir/author/shahriyar-fatahi/",
+      "https://interlux.ir/shop/page/4/",
+      "https://interlux.ir/shop/page/2/",
+      "https://interlux.ir/shop/page/3/",
+      "https://interlux.ir/shop/page/1/"
+    ],
+    "thin_content_under_300_words_count": 0,
+    "thin_content_under_300_words": [],
+    "duplicate_title_groups": 17,
+    "duplicate_meta_description_groups": 17,
+    "duplicate_h1_groups": 16,
+    "duplicate_titles": {
+      "چسب کاشی اسلب دیوار دو جزئی | اینترلوکس": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+      ],
+      "چسب کاشی سه جزئی اپوکسی | اینترلوکس": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d8%b3%d9%87-%d8%ac%d8%b2%d8%a6%db%8c-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D8%B3%D9%87-%D8%AC%D8%B2%D8%A6%DB%8C-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+      ],
+      "واتر استاپ بنتونیتی | اینترلوکس": [
+        "https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/",
+        "https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/"
+      ],
+      "هاردنر اپوکسی شفاف | اینترلوکس": [
+        "https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/",
+        "https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/"
+      ],
+      "رزین اپوکسی | اینترلوکس": [
+        "https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+        "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+      ],
+      "الیاف پلاستیکی | اینترلوکس": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+      ],
+      "الیاف پلی استر بتن | اینترلوکس": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/"
+      ],
+      "الیاف فلزی | اینترلوکس": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+      ],
+      "گروت پایه سیمانی | اینترلوکس": [
+        "https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/",
+        "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+      ],
+      "ترمیم کننده بتن آپوکسی (دو جزئی) | اینترلوکس": [
+        "https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+        "https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+      ],
+      "چسب بتن استحکامی | اینترلوکس": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+      ],
+      "اسپیسر | اینترلوکس": [
+        "https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/",
+        "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+      ],
+      "صفحه پیدا نشد - اینترلوکس": [
+        "https://interlux.ir/shop/",
+        "https://interlux.ir/shop/page/4/",
+        "https://interlux.ir/shop/page/2/",
+        "https://interlux.ir/shop/page/3/",
+        "https://interlux.ir/shop/page/1/"
+      ],
+      "روان کننده بتن | اینترلوکس": [
+        "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "فرا روان کننده بتن | اینترلوکس": [
+        "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "فوق روان کننده بتن | اینترلوکس": [
+        "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "گان تزریق ماستیک پلی یورتان | اینترلوکس": [
+        "https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/",
+        "https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/"
+      ]
+    },
+    "duplicate_meta_descriptions": {
+      "چسب کاشی اسلب دیوار دوجزئی اینترلوکس، از محصولات چسب کاشی و سرامیک و چسب سرامیک اسلب برای پروژه‌های ساختمانی. برای دریافت اطلاعات فنی و استعلام قیمت تماس بگیرید.": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+      ],
+      "چسب کاشی سه‌جزئی اپوکسی اینترلوکس، از محصولات چسب کاشی، سرامیک اسلب و چسب‌های استخری برای پروژه‌های ساختمانی. برای دریافت مشخصات فنی و استعلام قیمت تماس بگیرید.": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d8%b3%d9%87-%d8%ac%d8%b2%d8%a6%db%8c-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D8%B3%D9%87-%D8%AC%D8%B2%D8%A6%DB%8C-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+      ],
+      "واتر استاپ بنتونیتی اینترلوکس، از محصولات دسته عایق‌های رطوبتی برای کاربردهای آب‌بندی در پروژه‌های ساختمانی. برای دریافت مشخصات فنی و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/",
+        "https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/"
+      ],
+      "هاردنر اپوکسی شفاف اینترلوکس، محصولی از گروه افزودنی‌های بتن و مواد مهندسی برای کاربردهای تخصصی ساختمانی. برای دریافت مشخصات فنی و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/",
+        "https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/"
+      ],
+      "رزین اپوکسی اینترلوکس، محصولی از گروه افزودنی‌های بتن و مواد مهندسی برای کاربردهای تخصصی در پروژه‌های ساختمانی. برای دریافت اطلاعات فنی و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+        "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+      ],
+      "الیاف پلاستیکی اینترلوکس، از محصولات گروه افزودنی‌های بتن و الیاف بتن برای کاربردهای ساختمانی و عمرانی. برای دریافت مشخصات فنی، روش مصرف و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+      ],
+      "الیاف پلی‌استر بتن اینترلوکس، از محصولات دسته الیاف و افزودنی‌های بتن برای پروژه‌های ساختمانی و عمرانی. برای دریافت مشخصات فنی، میزان مصرف و استعلام قیمت تماس بگیرید.": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/"
+      ],
+      "الیاف فلزی اینترلوکس، از محصولات گروه افزودنی‌های بتن و الیاف بتن برای استفاده در پروژه‌های ساختمانی و عمرانی. برای دریافت مشخصات فنی، نحوه مصرف و استعلام قیمت تماس بگیرید.": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+      ],
+      "گروت پایه سیمانی اینترلوکس، محصولی از گروه گروت‌ها و ترمیم‌کننده‌ها برای کاربردهای تخصصی ساختمانی. برای دریافت مشخصات فنی، روش مصرف و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/",
+        "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+      ],
+      "ترمیم‌کننده بتن اپوکسی دوجزئی اینترلوکس، از محصولات گروه گروت‌ها و ترمیم‌کننده‌ها برای پروژه‌های ترمیمی ساختمان. برای اطلاعات فنی و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+        "https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+      ],
+      "چسب بتن استحکامی اینترلوکس، از محصولات گروه گروت‌ها و ترمیم‌کننده‌ها برای پروژه‌های ساختمانی و عمرانی. برای دریافت مشخصات فنی، روش مصرف و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+      ],
+      "اسپیسر اینترلوکس، از محصولات دسته ملزومات کاشی‌کاری برای استفاده در اجرای پروژه‌های کاشی و سرامیک. برای دریافت مشخصات محصول، راهنمای کاربرد و استعلام قیمت تماس بگیرید.": [
+        "https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/",
+        "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+      ],
+      "محصولات Archive - اینترلوکس": [
+        "https://interlux.ir/shop/",
+        "https://interlux.ir/shop/page/1/"
+      ],
+      "روان‌کننده بتن اینترلوکس، از محصولات گروه افزودنی‌های بتن و روان‌کننده بتن برای پروژه‌های ساختمانی و عمرانی. برای دریافت مشخصات فنی، میزان مصرف و استعلام قیمت تماس بگیرید.": [
+        "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "فرا روان‌کننده بتن اینترلوکس، از محصولات گروه روان‌کننده بتن و عایق‌های رطوبتی برای کاربردهای ساختمانی. برای دریافت مشخصات فنی، روش مصرف و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "فوق روان‌کننده بتن اینترلوکس، از محصولات گروه افزودنی‌ها و روان‌کننده‌های بتن برای پروژه‌های ساختمانی و عمرانی. برای دریافت مشخصات فنی، میزان مصرف و استعلام قیمت تماس بگیرید.": [
+        "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "گان تزریق ماستیک پلی‌یورتان اینترلوکس، از محصولات ملزومات کاشی‌کاری برای اجرای پروژه‌های ساختمانی. برای دریافت مشخصات فنی، راهنمای استفاده و استعلام قیمت با شرکت تماس بگیرید.": [
+        "https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/",
+        "https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/"
+      ]
+    },
+    "duplicate_h1s": {
+      "چسب کاشی اسلب دیوار دو جزئی": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%d8%b3%d9%84%d8%a8-%d8%af%db%8c%d9%88%d8%a7%d8%b1-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D9%BE%D9%88%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A8-%D8%AF%DB%8C%D9%88%D8%A7%D8%B1-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+      ],
+      "چسب کاشی سه جزئی اپوکسی": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%da%a9%d8%a7%d8%b4%db%8c-%d8%b3%d9%87-%d8%ac%d8%b2%d8%a6%db%8c-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%DA%A9%D8%A7%D8%B4%DB%8C-%D8%B3%D9%87-%D8%AC%D8%B2%D8%A6%DB%8C-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+      ],
+      "واتر استاپ بنتونیتی": [
+        "https://interlux.ir/product/%d9%88%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%be-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa%db%8c/",
+        "https://interlux.ir/product/%D9%88%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%BE-%D8%A8%D9%86%D8%AA%D9%88%D9%86%DB%8C%D8%AA%DB%8C/"
+      ],
+      "هاردنر اپوکسی شفاف": [
+        "https://interlux.ir/product/%d9%87%d8%a7%d8%b1%d8%af%d9%86%d8%b1-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%b4%d9%81%d8%a7%d9%81/",
+        "https://interlux.ir/product/%D9%87%D8%A7%D8%B1%D8%AF%D9%86%D8%B1-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%B4%D9%81%D8%A7%D9%81/"
+      ],
+      "رزین اپوکسی": [
+        "https://interlux.ir/product/%d8%b1%d8%b2%db%8c%d9%86-%d8%a7%d9%be%d9%88%da%a9%d8%b3%db%8c/",
+        "https://interlux.ir/product/%D8%B1%D8%B2%DB%8C%D9%86-%D8%A7%D9%BE%D9%88%DA%A9%D8%B3%DB%8C/"
+      ],
+      "الیاف پلاستیکی": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9%db%8c/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9%DB%8C/"
+      ],
+      "الیاف پلی استر بتن": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%d8%b1-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D8%AA%D9%86/"
+      ],
+      "الیاف فلزی": [
+        "https://interlux.ir/product/%d8%a7%d9%84%db%8c%d8%a7%d9%81-%d9%81%d9%84%d8%b2%db%8c/",
+        "https://interlux.ir/product/%D8%A7%D9%84%DB%8C%D8%A7%D9%81-%D9%81%D9%84%D8%B2%DB%8C/"
+      ],
+      "گروت پایه سیمانی": [
+        "https://interlux.ir/product/%da%af%d8%b1%d9%88%d8%aa-%d9%be%d8%a7%db%8c%d9%87-%d8%b3%db%8c%d9%85%d8%a7%d9%86%db%8c/",
+        "https://interlux.ir/product/%DA%AF%D8%B1%D9%88%D8%AA-%D9%BE%D8%A7%DB%8C%D9%87-%D8%B3%DB%8C%D9%85%D8%A7%D9%86%DB%8C/"
+      ],
+      "ترمیم کننده بتن آپوکسی (دو جزئی)": [
+        "https://interlux.ir/product/%d8%aa%d8%b1%d9%85%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86-%d8%a2%d9%be%d9%88%da%a9%d8%b3%db%8c-%d8%af%d9%88-%d8%ac%d8%b2%d8%a6%db%8c/",
+        "https://interlux.ir/product/%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86-%D8%A2%D9%BE%D9%88%DA%A9%D8%B3%DB%8C-%D8%AF%D9%88-%D8%AC%D8%B2%D8%A6%DB%8C/"
+      ],
+      "چسب بتن استحکامی": [
+        "https://interlux.ir/product/%da%86%d8%b3%d8%a8-%d8%a8%d8%aa%d9%86-%d8%a7%d8%b3%d8%aa%d8%ad%da%a9%d8%a7%d9%85%db%8c/",
+        "https://interlux.ir/product/%DA%86%D8%B3%D8%A8-%D8%A8%D8%AA%D9%86-%D8%A7%D8%B3%D8%AA%D8%AD%DA%A9%D8%A7%D9%85%DB%8C/"
+      ],
+      "اسپیسر": [
+        "https://interlux.ir/product/%d8%a7%d8%b3%d9%be%db%8c%d8%b3%d8%b1/",
+        "https://interlux.ir/product/%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3%D8%B1/"
+      ],
+      "روان کننده بتن": [
+        "https://interlux.ir/product/%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "فرا روان کننده بتن": [
+        "https://interlux.ir/product/%d9%81%d8%b1%d8%a7-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D9%81%D8%B1%D8%A7-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "فوق روان کننده بتن": [
+        "https://interlux.ir/product/%d9%81%d9%88%d9%82-%d8%b1%d9%88%d8%a7%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%aa%d9%86/",
+        "https://interlux.ir/product/%D9%81%D9%88%D9%82-%D8%B1%D9%88%D8%A7%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D8%AA%D9%86/"
+      ],
+      "گان تزریق ماستیک پلی یورتان": [
+        "https://interlux.ir/product/%da%af%d8%a7%d9%86-%d8%aa%d8%b2%d8%b1%db%8c%d9%82-%d9%85%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%be%d9%84%db%8c-%db%8c%d9%88%d8%b1%d8%aa%d8%a7%d9%86/",
+        "https://interlux.ir/product/%DA%AF%D8%A7%D9%86-%D8%AA%D8%B2%D8%B1%DB%8C%D9%82-%D9%85%D8%A7%D8%B3%D8%AA%DB%8C%DA%A9-%D9%BE%D9%84%DB%8C-%DB%8C%D9%88%D8%B1%D8%AA%D8%A7%D9%86/"
+      ]
+    },
+    "word_count_min": 639,
+    "word_count_max": 3380,
+    "word_count_avg": 1347.1
+  },
+  "issues_on_html_pages": [
+    {
+      "issue": "Slow Response Time",
+      "type": "error",
+      "category": "Performance",
+      "count": 103
+    },
+    {
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "category": "Accessibility",
+      "count": 83
+    },
+    {
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "category": "SEO",
+      "count": 68
+    },
+    {
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "category": "Duplication",
+      "count": 56
+    },
+    {
+      "issue": "Title Too Short",
+      "type": "warning",
+      "category": "SEO",
+      "count": 49
+    },
+    {
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "category": "Technical",
+      "count": 16
+    },
+    {
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "category": "SEO",
+      "count": 15
+    },
+    {
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "category": "SEO",
+      "count": 8
+    },
+    {
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "category": "Technical",
+      "count": 7
+    },
+    {
+      "issue": "Meta Description Too Short",
+      "type": "warning",
+      "category": "SEO",
+      "count": 5
+    },
+    {
+      "issue": "Noindex Tag Present",
+      "type": "error",
+      "category": "Indexability",
+      "count": 2
+    },
+    {
+      "issue": "Title Too Long",
+      "type": "warning",
+      "category": "SEO",
+      "count": 1
+    }
+  ],
+  "issues_all_resources": [
+    {
+      "issue": "Slow Response Time",
+      "type": "error",
+      "category": "Performance",
+      "count": 103
+    },
+    {
+      "issue": "Images Without Alt Text",
+      "type": "warning",
+      "category": "Accessibility",
+      "count": 83
+    },
+    {
+      "issue": "Meta Description Too Long",
+      "type": "warning",
+      "category": "SEO",
+      "count": 68
+    },
+    {
+      "issue": "Duplicate Content Detected",
+      "type": "warning",
+      "category": "Duplication",
+      "count": 56
+    },
+    {
+      "issue": "Title Too Short",
+      "type": "warning",
+      "category": "SEO",
+      "count": 49
+    },
+    {
+      "issue": "Canonical URL Different",
+      "type": "warning",
+      "category": "Technical",
+      "count": 16
+    },
+    {
+      "issue": "Missing H1 Tag",
+      "type": "error",
+      "category": "SEO",
+      "count": 15
+    },
+    {
+      "issue": "Missing Meta Description",
+      "type": "error",
+      "category": "SEO",
+      "count": 8
+    },
+    {
+      "issue": "Missing Canonical URL",
+      "type": "warning",
+      "category": "Technical",
+      "count": 7
+    },
+    {
+      "issue": "Meta Description Too Short",
+      "type": "warning",
+      "category": "SEO",
+      "count": 5
+    },
+    {
+      "issue": "Noindex Tag Present",
+      "type": "error",
+      "category": "Indexability",
+      "count": 2
+    },
+    {
+      "issue": "Title Too Long",
+      "type": "warning",
+      "category": "SEO",
+      "count": 1
+    }
+  ]
+}
